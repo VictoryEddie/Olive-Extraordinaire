@@ -1,0 +1,151 @@
+Services-[ wigging, ventilating, makeup, revamping, wigging tools, training]
+
+Clothing- [Tops, Jackets]
+
+About Me
+
+Course- [ wigging, ventilating, revamping]
+
+Contact 
+
+
+Services
+Clothing
+About Me
+Course
+Contact
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Using the image uploaded create and design a beautiful and clean website for a hair and cloth store using any of the different colors in the image, for the following pages
+home page, about me page, services page[in here you will add the following as services rendered (wigging, ventilating, makeup, revamping, wigging tools, training)], clothing page[ only tops and jackets] and contacts page. Please note the design should be first created and confirmed by me before coding can begin.
+PLEASE CAREFULLY READ THROUGH ALL INSTRUCTIONS LINE BY LINE AND MAKE SURE YOU UNDERSTAND WHAT IS ASKED OF YOU. DO NOT ATTEMPT TO ANSWER WITHOUT UNDERSTANDING EVERYTHING ASKED OF YOU TO DO, IF YOU DO NOT UNDERSTAND AN INSTRUCTION PLEASE ASK FOR CLARIFICATION. THANK YOU!
+
+
+
+
+
+
+Website Design Proposal for Olive Extraordinaire
+Below is a clean, elegant design concept inspired by the logo’s gold tones, dark textured background, and sophisticated vibe. Please review each section and let me know if it aligns with your vision or if you’d like any tweaks before we move into coding.
+
+Color Palette
+- Primary Gold: #D4AF37
+- Deep Charcoal: #2C2C2C
+- Soft Black: #1A1A1A
+- Pure White: #FFFFFF
+- Olive Accent: #808000
+
+Typography
+- Heading Font: Playfair Display (elegant serif, gold for H1/H2)
+- Body Font: Montserrat (clean sans-serif, charcoal or black)
+- Button/Text Accent: Montserrat Semi-Bold
+
+Imagery & Iconography
+- Hero and banners: high-res photos of styled wigs, makeup studio shots, model wearing tops/jackets
+- Service icons: minimal line drawings in gold on white circles
+- Textured backgrounds: subtle charcoal patterns (echoing logo’s texture)
+
+Navigation Structure
+- Home
+- About Me
+- Services
+- Clothing
+- Tops
+- Jackets
+- Contact
+Sticky nav bar with gold underline on hover. Mobile: hamburger menu with slide-out panel in dark background.
+
+1. Home Page
+- Full-width hero section with dark textured overlay and gold “Olive Extraordinaire” logo centered
+- Tagline “YOU’LL TURN HEADS” in uppercase white over hero
+- Call-to-Action button “Book Your Experience” (gold background, white text)
+- Featured services preview (3-column grid: wigging, makeup, revamping) with icons, hover animations
+- Showcase “New Arrivals” in clothing (tops & jackets carousel)
+- Testimonials slider on white background with gold quotation mark icon
+- Footnote with social media icons (Instagram, WhatsApp)
+
+2. About Me Page
+- Banner: portrait of the stylist/founder on charcoal background
+- Two-column section:
+- Left: personal story and mission in Montserrat (black on white)
+- Right: timeline of milestones (icon + year) with olive and gold accents
+- Behind-the-scenes gallery: four images in a neat grid
+- “Why Choose Olive” callout in gold box with three bullet points
+
+3. Services Page
+- Intro banner: “Our Expertise” on dark background with olive accent line
+- Service list in two columns:
+- Wigging
+- Ventilating
+- Makeup
+- Revamping
+- Wigging Tools
+- Training
+- Each service card: gold icon, title in Playfair Display, short description, “Learn More” link
+- Pricing tiers section (basic, premium, deluxe) with hover highlight in gold
+- Book-now call-to-action at bottom
+
+4. Clothing Page
+- Split tabs at top: “Tops”  “Jackets” (gold underline on active tab)
+- Responsive product grid (3 per row) with hover overlay showing “Add to Cart”
+- Product card: image, name in Montserrat, price in gold, quick view icon
+- Filter sidebar (white background): size, color (olive/gold/black), price range
+- “Shop All” button in gold at page bottom
+
+5. Contact Page
+- Full-width map embed section (dark overlay, gold markers)
+- Two-column contact section:
+- Left: contact form (Name, Email, Service Interest dropdown, Message, Submit button in gold)
+- Right: contact details (Instagram: @Olive_extraordinaire • WhatsApp: 07033519557) with icons
+- Footer: newsletter signup (white input + gold button) and quick links in charcoal bar
+
+n. [This is for the training part] 
+if you click the link to training link not from the choose services place.
+a payment wall will popup and after payment a telegram link will be given to the payer for the service the payed for
